@@ -1,0 +1,14 @@
+config.json
+recipes.json
+**/Backups/
+**/Published/
+**/Photos/
+**/Data/
+*.tmp
+.env
+.env.*
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
