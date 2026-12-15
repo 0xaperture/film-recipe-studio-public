@@ -1,6 +1,6 @@
 # Film Recipe Studio
 
-A personal photography project by Sonny Ayran (Ayran Photography), built to organize digital film simulation recipes, explore camera color aesthetics, and carry a portable recipe book into the field.
+A personal photography project built to organize digital film simulation recipes, explore camera color aesthetics, and carry a portable recipe book into the field.
 
 **Current release: v1.7** · Python / Streamlit · Local-first · No AI API required
 
