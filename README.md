@@ -45,6 +45,6 @@ This repository documentation describes v1.7. Windows runtime and mobile viewer 
 
 ## Author
 
-Sonny Ayran · Ayran Photography · Instagram: [@ayrans](https://www.instagram.com/ayrans/)
+Sonny Ayran
 
 This documentation does not grant a license to application source code or photographs. See the repository owner's published license, if any.
